@@ -1,0 +1,6 @@
+{
+  "name": "vercel-gaizhanqu-proxy",
+  "version": "1.0.0",
+  "description": "Vercel 代理 gaizhanqu.com 战力查询 API（HTTPS）",
+  "private": true
+}
